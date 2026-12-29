@@ -136,3 +136,56 @@
 | 128 | [小马宋商业观察](https://www.xiaoyuzhoufm.com/podcast/61ab6c4990006c9eb4823bf0) |
 | 129 | [疯投圈](https://www.xiaoyuzhoufm.com/podcast/5e280faf418a84a0461fbd39) |
 | 130 | [冰镇电波](https://www.xiaoyuzhoufm.com/podcast/61df010313704eb05c10dece) |
+
+## 音频下载（download_podcasts.py）
+
+仓库附带一个免登录的小宇宙音频下载器 `download_podcasts.py`（仅依赖 Python 3.8+ 标准库，无需 `pip install`）。配套的 `config.json` 已预填本清单全部 130 档播客的 `name` 与 `pid`，只需把想下的那档 `enabled` 改成 `true`。
+
+### 快速开始
+
+```bash
+python download_podcasts.py --dry-run        # 只列出会下载的单集，不下载
+python download_podcasts.py                  # 按 config.json 正式下载
+python download_podcasts.py --only 硅谷101   # 只处理指定播客（名称或 PID 子串，逗号分隔）
+python download_podcasts.py --latest 5       # 临时覆盖每档「最新 N 期」
+python download_podcasts.py --config my.json # 使用其他配置文件
+```
+
+### 配置说明（config.json）
+
+| 字段 | 默认 | 说明 |
+| --- | --- | --- |
+| `output_dir` | `./downloads` | 音频输出目录（相对路径以 config.json 所在目录为基准） |
+| `metadata_dir` | `./metadata` | 元数据输出目录，每档播客生成同名 `.json` + `.csv` |
+| `concurrency` | `3` | 同时下载的文件数（建议 2–3） |
+| `retries` | `3` | 单个文件失败重试次数 |
+| `timeout` | `30` | 网络超时（秒） |
+| `defaults` | 见下 | 全局下载规则，可被 `podcasts` 单档配置覆盖 |
+| `podcasts` | — | 播客列表：`name`、`pid`、`enabled`，以及可选的单档覆盖项 |
+
+`defaults` 可用的规则：
+
+| 字段 | 说明 |
+| --- | --- |
+| `latest` | 每档下载最新 N 期；`"all"` 表示网页可见的全部（最多 15 期）。示例配置为 `2` |
+| `after` / `before` | 只保留该日期（含）之后 / 之前发布的单集，格式 `"YYYY-MM-DD"`（北京时间），默认 `null` 不限制 |
+| `include` / `exclude` | 标题关键词列表：`include` 命中任一才下，`exclude` 命中任一就跳过 |
+| `filename_template` | 文件名模板，占位符 `{podcast}` `{date}` `{title}` `{eid}` `{ext}` |
+
+单档覆盖示例：
+
+```json
+{"name": "纵横四海", "pid": "62694abdb221dd5908417d1e", "enabled": true, "latest": 5, "after": "2025-01-01"}
+```
+
+### 输出
+
+- **音频**：默认平铺在 `downloads/`，默认文件名 `{podcast}_{date}_{title}.{ext}`，例如 `纵横四海_2025-03-01_标题.m4a`。想按播客分文件夹，把模板改为 `{podcast}/{date}_{title}.{ext}` 即可（自动建子目录）。
+- **元数据**：`metadata/` 下每档一份 `<播客名>_<pid>.json` 与 `.csv`，记录标题、发布时间、时长、文件大小、播放/评论/收藏数、音频直链、单集链接、本地文件名、下载状态。
+
+### 行为与限制
+
+- 免登录抓取公开播客页内嵌数据，**每档最多只能拿到最新 15 集**；更早的历史单集需登录 App 接口，本程序不涉及。
+- 付费/私密单集自动跳过并计数。
+- 已完整下载的单集（文件大小与远端一致）自动跳过；未下完的 `.part` 文件会断点续传。
+- 重复运行安全，不会覆盖已下好的文件。
