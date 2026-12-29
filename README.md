@@ -137,7 +137,7 @@
 | 129 | [疯投圈](https://www.xiaoyuzhoufm.com/podcast/5e280faf418a84a0461fbd39) |
 | 130 | [冰镇电波](https://www.xiaoyuzhoufm.com/podcast/61df010313704eb05c10dece) |
 
-## 音频下载（download_podcasts.py）
+## 音频下载
 
 仓库附带一个免登录的小宇宙音频下载器 `download_podcasts.py`（仅依赖 Python 3.8+ 标准库，无需 `pip install`）。配套的 `config.json` 已预填本清单全部 130 档播客的 `name` 与 `pid`，只需把想下的那档 `enabled` 改成 `true`。
 
