@@ -4,7 +4,7 @@
 
 收录了来自知乎、公众号等平台推荐的小宇宙播客。
 
-共 130 档，按主题分为 10 类；点击播客名直达小宇宙页面。
+共 105 档，按主题分为 10 类；点击播客名直达小宇宙页面。
 
 <table>
   <thead>
@@ -12,7 +12,7 @@
   </thead>
   <tbody>
     <tr>
-      <td rowspan="23">商业·投资·创业</td>
+      <td rowspan="20">商业·投资·创业</td>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/6013f9f58e2f7ee375cf4216">知行小酒馆</a></td>
     </tr>
     <tr>
@@ -52,13 +52,7 @@
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/646d6bfa53a5e5ea14e69c7c">厚雪长波</a></td>
     </tr>
     <tr>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/61c3fafb6b3149acbfac1e29">文理两开花</a></td>
-    </tr>
-    <tr>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/62382c1103bea1ebfffa1c00">半拿铁 | 商业沉浮录</a></td>
-    </tr>
-    <tr>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e280fb1418a84a0461fcaba">到海外去</a></td>
     </tr>
     <tr>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e7cc056418a84a0469754be">钱粮胡同FM</a></td>
@@ -73,16 +67,13 @@
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/62c6ae08c4eaa82b112b9c84">高能量</a></td>
     </tr>
     <tr>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/606d11aa2f50120e1061eec7">上二楼</a></td>
-    </tr>
-    <tr>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/61ab6c4990006c9eb4823bf0">小马宋商业观察</a></td>
     </tr>
     <tr>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e280faf418a84a0461fbd39">疯投圈</a></td>
     </tr>
     <tr>
-      <td rowspan="15">科技·AI·互联网</td>
+      <td rowspan="12">科技·AI·互联网</td>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e5c52c9418a84a04625e6cc">硅谷101</a></td>
     </tr>
     <tr>
@@ -92,9 +83,6 @@
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/61933ace1b4320461e91fd55">晚点聊 LateTalk</a></td>
     </tr>
     <tr>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/686a1832222ae2de21fea940">WhynotTV Podcast</a></td>
-    </tr>
-    <tr>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e280fab418a84a0461faa3c">三五环</a></td>
     </tr>
     <tr>
@@ -102,12 +90,6 @@
     </tr>
     <tr>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/61358d971c5d56efe5bcb5d2">乱翻书</a></td>
-    </tr>
-    <tr>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/69522fb9ce974ab09e231c26">硅谷早知道</a></td>
-    </tr>
-    <tr>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e2864f7418a84a04628f2da">捕蛇者说</a></td>
     </tr>
     <tr>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e4ff455418a84a046969e5c">软件那些事儿</a></td>
@@ -128,7 +110,7 @@
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/61df010313704eb05c10dece">冰镇电波</a></td>
     </tr>
     <tr>
-      <td rowspan="8">读书·写作·出版</td>
+      <td rowspan="7">读书·写作·出版</td>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/62694abdb221dd5908417d1e">纵横四海</a></td>
     </tr>
     <tr>
@@ -147,13 +129,10 @@
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/6152cdfdfe9d08537eeaef2c">红楼慢炖</a></td>
     </tr>
     <tr>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e3d21eb418a84a04619b793">路书</a></td>
-    </tr>
-    <tr>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/662f6fca485813145045a08d">是个小人物</a></td>
     </tr>
     <tr>
-      <td rowspan="20">人文·历史·泛文化</td>
+      <td rowspan="12">人文·历史·泛文化</td>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e2aaf28418a84a046542eb7">没理想编辑部</a></td>
     </tr>
     <tr>
@@ -169,16 +148,7 @@
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5ec6105c418a84a0469e29d3">子非鱼</a></td>
     </tr>
     <tr>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e280faa418a84a0461f9e09">智族Talk（GQ Talk）</a></td>
-    </tr>
-    <tr>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/616aaafe39513177a431af77">那不奈斯</a></td>
-    </tr>
-    <tr>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5f72b66083c34e85dd14fde9">东腔西调</a></td>
-    </tr>
-    <tr>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/6035cdd65adb9cbb5ea6f9a2">各站停车 | Local FM</a></td>
     </tr>
     <tr>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5ece95fa418a84a046b9db3b">中间地带</a></td>
@@ -187,25 +157,10 @@
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/618cebda51faf40f83f54ab9">人文清华播客：对话清华学者</a></td>
     </tr>
     <tr>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e284e0d418a84a046269496">PAGE SEVEN</a></td>
-    </tr>
-    <tr>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e29886f418a84a0463e889d">天书广播</a></td>
     </tr>
     <tr>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e787bbc418a84a046346524">naive理想国（原Naive咖啡馆）</a></td>
-    </tr>
-    <tr>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e3d840c418a84a046243737">维生素E|经济学与哲学知识分享</a></td>
-    </tr>
-    <tr>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/607c647cc94fccfc2d3eed4a">小凤直播室 访谈录</a></td>
-    </tr>
-    <tr>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e285247418a84a046271f16">说归说</a></td>
-    </tr>
-    <tr>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e280faa418a84a0461f9bfe">不可理论</a></td>
     </tr>
     <tr>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e280faa418a84a0461f9d8d">博物志</a></td>
@@ -236,7 +191,7 @@
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e2831ed418a84a046231c00">声东击西</a></td>
     </tr>
     <tr>
-      <td rowspan="21">成长·心理·职场</td>
+      <td rowspan="19">成长·心理·职场</td>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/65cef9e3cace72dff8d98de3">天真不天真</a></td>
     </tr>
     <tr>
@@ -273,9 +228,6 @@
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/6716e9a30d2f24f289d3effb">自我中心主义</a></td>
     </tr>
     <tr>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e74543a418a84a046c4e50e">得意忘形</a></td>
-    </tr>
-    <tr>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/6024c3e5bc1c2d25787e74a5">放学以后After school</a></td>
     </tr>
     <tr>
@@ -295,9 +247,6 @@
     </tr>
     <tr>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5edad24e418a84a04698e803">Blow Your Mind (BYM)</a></td>
-    </tr>
-    <tr>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e280faa418a84a0461f9c91">无业游民 The Unemployable</a></td>
     </tr>
     <tr>
       <td rowspan="8">女性·关系·生活</td>
@@ -325,7 +274,7 @@
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/67f139a49276624a5940b65a">翼起退休</a></td>
     </tr>
     <tr>
-      <td rowspan="5">健康·科学·科普</td>
+      <td rowspan="4">健康·科学·科普</td>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/63524ea82a992d56e91e63f7">万物生长FM</a></td>
     </tr>
     <tr>
@@ -338,13 +287,7 @@
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/6693ae814ce7c8de0f47e220">菠萝健康派</a></td>
     </tr>
     <tr>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e7c6d39418a84a0468a8af2">跳一跳摘到的果子</a></td>
-    </tr>
-    <tr>
-      <td rowspan="8">影视·音乐·艺术</td>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/61e92f7d3f4432159ba35f32">纯属叙构</a></td>
-    </tr>
-    <tr>
+      <td rowspan="5">影视·音乐·艺术</td>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e280faa418a84a0461f9bfb">展开讲讲</a></td>
     </tr>
     <tr>
@@ -357,16 +300,10 @@
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e280faf418a84a0461fba0d">黑水公园</a></td>
     </tr>
     <tr>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/5ee311aa418a84a046255453">春日屋</a></td>
-    </tr>
-    <tr>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e5be2b3418a84a046127763">Vibration 歪波音室</a></td>
     </tr>
     <tr>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/6080f8bfe100eda29dbd9217">你好妹妹Radio2021</a></td>
-    </tr>
-    <tr>
-      <td rowspan="15">喜剧·闲聊·泛谈</td>
+      <td rowspan="11">喜剧·闲聊·泛谈</td>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/68dbd6cc8d35ed29c3064e9d">模棱三可</a></td>
     </tr>
     <tr>
@@ -379,25 +316,13 @@
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/620e4b8f52d497504647ce24">霓达播客</a></td>
     </tr>
     <tr>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e280faf418a84a0461fba4d">车间访谈</a></td>
-    </tr>
-    <tr>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e280fac418a84a0461fb0ac">面面相趣</a></td>
-    </tr>
-    <tr>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e280fac418a84a0461fb129">无聊斋</a></td>
     </tr>
     <tr>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e280faa418a84a0461f9ad8">日谈公园</a></td>
     </tr>
     <tr>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/5fa17e6f83c34e85ddebd322">吹水不擦嘴</a></td>
-    </tr>
-    <tr>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e280fa7418a84a0461f912b">谐星聊天会</a></td>
-    </tr>
-    <tr>
-      <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e280fab418a84a0461fa5f3">一言不合</a></td>
     </tr>
     <tr>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e284c39418a84a046263d8a">跟宇宙结婚</a></td>
