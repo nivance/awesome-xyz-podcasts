@@ -1,0 +1,4 @@
+downloads/
+metadata/
+*.part
+__pycache__/
