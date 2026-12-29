@@ -12,7 +12,9 @@
 
 配置文件 config.json（UTF-8，JSON）：
     output_dir        音频输出目录，所有音频平铺在这一个目录里（相对路径以配置文件所在目录为基准）
-    metadata_dir      元数据目录，每档播客输出一个 .json 和一个 .csv
+    metadata_dir      元数据目录，每档播客输出一个 .json 和一个 .csv；
+                      相对路径以 output_dir 为基准（默认 ./metadata 即 <output_dir>/metadata），
+                      绝对路径则直接使用
     defaults          默认下载规则，可被 podcasts 里每档的配置覆盖：
         latest            每档下载最新 N 期；填 "all" 表示网页可见的全部（每档最多 15 期）
         after / before    可选，只保留该日期（含）之后 / 之前发布的单集，"YYYY-MM-DD"（北京时间）
@@ -343,7 +345,11 @@ def load_config(path):
     base = os.path.dirname(os.path.abspath(path))
     cfg["_base"] = base
     cfg["_output_dir"] = os.path.normpath(os.path.join(base, cfg.get("output_dir") or "downloads"))
-    cfg["_metadata_dir"] = os.path.normpath(os.path.join(base, cfg.get("metadata_dir") or "metadata"))
+    meta_raw = cfg.get("metadata_dir") or "metadata"
+    if os.path.isabs(meta_raw):
+        cfg["_metadata_dir"] = os.path.normpath(meta_raw)
+    else:
+        cfg["_metadata_dir"] = os.path.normpath(os.path.join(cfg["_output_dir"], meta_raw))
     return cfg
 
 

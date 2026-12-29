@@ -156,7 +156,7 @@ python download_podcasts.py --config my.json # 使用其他配置文件
 | 字段 | 默认 | 说明 |
 | --- | --- | --- |
 | `output_dir` | `./downloads` | 音频输出目录（相对路径以 config.json 所在目录为基准） |
-| `metadata_dir` | `./metadata` | 元数据输出目录，每档播客生成同名 `.json` + `.csv` |
+| `metadata_dir` | `./metadata` | 元数据输出目录，每档播客生成同名 `.json` + `.csv`；相对路径以 `output_dir` 为基准（默认即 `<output_dir>/metadata`），绝对路径则直接使用 |
 | `concurrency` | `3` | 同时下载的文件数（建议 2–3） |
 | `retries` | `3` | 单个文件失败重试次数 |
 | `timeout` | `30` | 网络超时（秒） |
@@ -181,7 +181,7 @@ python download_podcasts.py --config my.json # 使用其他配置文件
 ### 输出
 
 - **音频**：默认平铺在 `downloads/`，默认文件名 `{podcast}_{date}_{title}.{ext}`，例如 `纵横四海_2025-03-01_标题.m4a`。想按播客分文件夹，把模板改为 `{podcast}/{date}_{title}.{ext}` 即可（自动建子目录）。
-- **元数据**：`metadata/` 下每档一份 `<播客名>_<pid>.json` 与 `.csv`，记录标题、发布时间、时长、文件大小、播放/评论/收藏数、音频直链、单集链接、本地文件名、下载状态。
+- **元数据**：默认在 `<output_dir>/metadata/` 下，每档一份 `<播客名>_<pid>.json` 与 `.csv`，记录标题、发布时间、时长、文件大小、播放/评论/收藏数、音频直链、单集链接、本地文件名、下载状态。
 
 ### 行为与限制
 
