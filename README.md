@@ -1,5 +1,7 @@
 # 小宇宙播客推荐
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 收录了来自知乎、公众号等平台推荐的小宇宙播客。
 
 | # | 播客 |
