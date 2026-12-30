@@ -47,6 +47,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date, datetime, timedelta, timezone
 from urllib import request as urlreq
+from urllib.error import HTTPError
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36")
@@ -237,6 +238,9 @@ def select_episodes(pod, rules):
 
 def download_one(url, dest, expected_size, timeout, retries):
     """下载单个音频。返回 (status, detail)，status 为 downloaded / skipped / failed。"""
+    if expected_size is not None and expected_size <= 0:
+        # 部分节目在公开页上 media.size 为 0，按“未知大小”处理
+        expected_size = None
     if os.path.exists(dest):
         cur = os.path.getsize(dest)
         if expected_size is None or cur == expected_size:
@@ -248,13 +252,26 @@ def download_one(url, dest, expected_size, timeout, retries):
     for attempt in range(retries + 1):
         try:
             offset = os.path.getsize(part) if os.path.exists(part) else 0
-            if expected_size is not None and offset >= expected_size:
+            if expected_size is not None and offset >= expected_size and os.path.exists(part):
                 os.replace(part, dest)
                 return "downloaded", "续传完成"
             headers = {}
             if offset:
                 headers["Range"] = "bytes=%d-" % offset
-            with http_get(url, timeout, headers) as resp:
+            try:
+                resp = http_get(url, timeout, headers)
+            except HTTPError as e:
+                if e.code == 416 and offset > 0 and os.path.exists(part):
+                    # 416 说明请求的起点已超出远端文件长度。若 .part 已接近声明大小，
+                    # 多半是页面声明的 size 略大于实际音频（实测差 0.3~0.8 MB），直接按完整保存。
+                    part_size = os.path.getsize(part)
+                    if part_size > 0 and (expected_size is None or part_size >= expected_size * 0.9):
+                        os.replace(part, dest)
+                        return "downloaded", "远端已到末尾，按完整保存(%d 字节)" % part_size
+                    os.remove(part)
+                    raise IOError("HTTP 416 且续传文件不可信，已删除重试")
+                raise
+            with resp:
                 append = offset > 0 and resp.status == 206
                 if not append:
                     offset = 0
