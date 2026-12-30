@@ -11,15 +11,17 @@
     python download_podcasts.py --config my.json    # 使用其他配置文件
 
 配置文件 config.json（UTF-8，JSON）：
-    output_dir        音频输出目录，所有音频平铺在这一个目录里（相对路径以配置文件所在目录为基准）
-    metadata_dir      元数据目录，每档播客输出一个 .json 和一个 .csv；
+    output_dir        音频输出根目录，其下按播客名各建一个子目录存放音频
+                      （相对路径以配置文件所在目录为基准）
+    metadata_dir      元数据目录，每档播客输出一个 .json 和一个 .csv，统一平铺在此目录；
                       相对路径以 output_dir 为基准（默认 ./metadata 即 <output_dir>/metadata），
                       绝对路径则直接使用
     defaults          默认下载规则，可被 podcasts 里每档的配置覆盖：
         latest            每档下载最新 N 期；填 "all" 表示网页可见的全部（每档最多 15 期）
         after / before    可选，只保留该日期（含）之后 / 之前发布的单集，"YYYY-MM-DD"（北京时间）
         include / exclude 可选，标题关键词列表：include 命中任一才下；exclude 命中任一就跳过
-        filename_template 文件名模板，占位符 {podcast} {date} {title} {eid} {ext}
+        filename_template 文件名模板，占位符 {podcast} {date} {title} {eid} {ext}；
+                          默认 {date}_{title}.{ext}（播客名已体现在目录名中）
     concurrency       同时下载的文件数（建议 2-3）
     retries           单个文件失败重试次数
     timeout           网络超时秒数
@@ -359,7 +361,7 @@ def merge_rules(defaults, entry):
         if k in entry and entry[k] is not None:
             rules[k] = entry[k]
     rules.setdefault("latest", 10)
-    rules.setdefault("filename_template", "{podcast}_{date}_{title}.{ext}")
+    rules.setdefault("filename_template", "{date}_{title}.{ext}")
     return rules
 
 
@@ -404,7 +406,7 @@ def main(argv=None):
         entries.append(e)
 
     log("配置文件：%s" % os.path.abspath(args.config))
-    log("音频目录：%s" % output_dir)
+    log("音频根目录：%s（按播客名建子目录）" % output_dir)
     log("元数据目录：%s" % metadata_dir)
     if only:
         log("--only 生效：%s" % ", ".join(only))
@@ -421,6 +423,7 @@ def main(argv=None):
     meta_jobs = []  # (pod_title, pid, records, episode_count_total, fetched_at)
     failed_podcasts = []
     total_non_public = 0
+    used_dirs = {}  # 目录名小写 -> pid，防止不同播客同名目录冲突
 
     for idx, entry in enumerate(entries, 1):
         pid = entry["pid"].strip()
@@ -437,6 +440,13 @@ def main(argv=None):
             continue
 
         pod_title = (pod.get("title") or label).strip()
+        dir_name = clean_name(pod_title, maxlen=60)
+        if dir_name.lower() in used_dirs and used_dirs[dir_name.lower()] != pid:
+            dir_name = "%s_%s" % (dir_name[:50].rstrip(". "), (pid or "unknown")[:8])
+        used_dirs[dir_name.lower()] = pid
+        pod_dir = os.path.join(output_dir, dir_name)
+        if not args.dry_run:
+            os.makedirs(pod_dir, exist_ok=True)
         eps = pod.get("episodes") or []
         total = pod.get("episodeCount")
         records, info = select_episodes(pod, rules)
@@ -457,7 +467,7 @@ def main(argv=None):
                 stem, dot, ext = fname.rpartition(".")
                 fname = "%s_%s.%s" % (stem, (ep.get("eid") or "")[:8], ext)
             seen_names.add(fname.lower())
-            dest = os.path.join(output_dir, fname)
+            dest = os.path.join(pod_dir, fname)
             d = local_date(ep)
             rec = {
                 "podcast": pod_title,
@@ -473,12 +483,12 @@ def main(argv=None):
                 "comment_count": ep.get("commentCount"),
                 "favorite_count": ep.get("favoriteCount"),
                 "description": ep.get("description") or "",
-                "file": fname,
+                "file": os.path.join(dir_name, fname),
                 "status": "pending",
                 "detail": "",
             }
             if args.dry_run:
-                log("   - %s  %s  %s" % (d.isoformat() if d else "?", human_size(size), fname))
+                log("   - %s  %s  %s" % (d.isoformat() if d else "?", human_size(size), os.path.join(dir_name, fname)))
             rec_list.append(rec)
             all_tasks.append({
                 "podcast": pod_title, "pid": pid, "rec": rec,

@@ -357,8 +357,8 @@ python download_podcasts.py --config my.json # 使用其他配置文件
 
 | 字段 | 默认 | 说明 |
 | --- | --- | --- |
-| `output_dir` | `./downloads` | 音频输出目录（相对路径以 config.json 所在目录为基准） |
-| `metadata_dir` | `./metadata` | 元数据输出目录，每档播客生成同名 `.json` + `.csv`；相对路径以 `output_dir` 为基准（默认即 `<output_dir>/metadata`），绝对路径则直接使用 |
+| `output_dir` | `./downloads` | 音频输出根目录，其下按播客名各建一个子目录存放音频（相对路径以 config.json 所在目录为基准） |
+| `metadata_dir` | `./metadata` | 元数据输出目录，所有元数据统一平铺在此，每档播客生成一份 `.json` + `.csv`；相对路径以 `output_dir` 为基准（默认即 `<output_dir>/metadata`），绝对路径则直接使用 |
 | `concurrency` | `3` | 同时下载的文件数（建议 2–3） |
 | `retries` | `3` | 单个文件失败重试次数 |
 | `timeout` | `30` | 网络超时（秒） |
@@ -372,7 +372,7 @@ python download_podcasts.py --config my.json # 使用其他配置文件
 | `latest` | 每档下载最新 N 期；`"all"` 表示网页可见的全部（最多 15 期）。示例配置为 `2` |
 | `after` / `before` | 只保留该日期（含）之后 / 之前发布的单集，格式 `"YYYY-MM-DD"`（北京时间），默认 `null` 不限制 |
 | `include` / `exclude` | 标题关键词列表：`include` 命中任一才下，`exclude` 命中任一就跳过 |
-| `filename_template` | 文件名模板，占位符 `{podcast}` `{date}` `{title}` `{eid}` `{ext}` |
+| `filename_template` | 播客目录内的文件名模板，占位符 `{podcast}` `{date}` `{title}` `{eid}` `{ext}`；默认 `{date}_{title}.{ext}`（播客名已体现在目录名中） |
 
 单档覆盖示例：
 
@@ -382,8 +382,19 @@ python download_podcasts.py --config my.json # 使用其他配置文件
 
 ### 输出
 
-- **音频**：默认平铺在 `downloads/`，默认文件名 `{podcast}_{date}_{title}.{ext}`，例如 `纵横四海_2025-03-01_标题.m4a`。想按播客分文件夹，把模板改为 `{podcast}/{date}_{title}.{ext}` 即可（自动建子目录）。
-- **元数据**：默认在 `<output_dir>/metadata/` 下，每档一份 `<播客名>_<pid>.json` 与 `.csv`，记录标题、发布时间、时长、文件大小、播放/评论/收藏数、音频直链、单集链接、本地文件名、下载状态。
+- **音频**：按播客名分目录，默认结构如下；文件名模板默认 `{date}_{title}.{ext}`，不含播客名。不同播客若名称重名，目录名会自动追加 PID 前 8 位区分。
+  ```
+  downloads/
+  ├── 纵横四海/
+  │   └── 2025-03-01_标题.m4a
+  ├── 知行小酒馆/
+  │   └── 2026-12-28_标题.m4a
+  └── metadata/
+      ├── 纵横四海_<pid>.json
+      ├── 纵横四海_<pid>.csv
+      └── ...
+  ```
+- **元数据**：统一平铺在 `<output_dir>/metadata/` 下，每档一份 `<播客名>_<pid>.json` 与 `.csv`，记录标题、发布时间、时长、文件大小、播放/评论/收藏数、音频直链、单集链接、本地相对路径（`<播客名>/<文件名>`）、下载状态。
 
 ### 行为与限制
 
