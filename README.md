@@ -4,7 +4,7 @@
 
 收录了来自知乎、公众号等平台推荐的小宇宙播客。
 
-共 105 档，按主题分为 10 类；点击播客名直达小宇宙页面。
+共 134 档，按主题分为 10 类；点击播客名直达小宇宙页面。
 
 <table>
   <thead>
@@ -12,7 +12,7 @@
   </thead>
   <tbody>
     <tr>
-      <td rowspan="20">商业·投资·创业</td>
+      <td rowspan="24">商业·投资·创业</td>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/6013f9f58e2f7ee375cf4216">知行小酒馆</a></td>
     </tr>
     <tr>
@@ -73,7 +73,19 @@
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e280faf418a84a0461fbd39">疯投圈</a></td>
     </tr>
     <tr>
-      <td rowspan="12">科技·AI·互联网</td>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/603845b65adb9cbb5ea6f9c5">墙裂坛</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/6819d5a7e37664602a344e0e">信号与噪声</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/652fda39f071cb959eef1af4">虚实之间True Imagination</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/67b18c9596e13cadcb525ad6">月球大叔</a></td>
+    </tr>
+    <tr>
+      <td rowspan="13">科技·AI·互联网</td>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e5c52c9418a84a04625e6cc">硅谷101</a></td>
     </tr>
     <tr>
@@ -110,6 +122,9 @@
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/61df010313704eb05c10dece">冰镇电波</a></td>
     </tr>
     <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/6a9956fafbb9512fc83ddbb5">Next Token | 词元之外</a></td>
+    </tr>
+    <tr>
       <td rowspan="7">读书·写作·出版</td>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/62694abdb221dd5908417d1e">纵横四海</a></td>
     </tr>
@@ -132,7 +147,7 @@
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/662f6fca485813145045a08d">是个小人物</a></td>
     </tr>
     <tr>
-      <td rowspan="12">人文·历史·泛文化</td>
+      <td rowspan="20">人文·历史·泛文化</td>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e2aaf28418a84a046542eb7">没理想编辑部</a></td>
     </tr>
     <tr>
@@ -169,7 +184,31 @@
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e4ff4c7418a84a046977618">看理想圆桌</a></td>
     </tr>
     <tr>
-      <td rowspan="7">社会·国际·观察</td>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/65bef356fb83c7fafa8174b1">山有虎</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/641a56fc15e3dbb6fc3545b2">历史学人</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/6931553f9b4b1a003186ac06">怪东西Weird History</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/6385c023afa7be22a6ba3df6">边角聊</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/696496f4db4738160d5fabde">诗梳风</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/67f0a80ddc3844bda6fb5b50">蜉蝣天地 Meanders</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/62fd05da83fbbc3bfd39689d">禁止携带</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/697d89b181f5d59286969451">时雨集</a></td>
+    </tr>
+    <tr>
+      <td rowspan="9">社会·国际·观察</td>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/640482a886730b8173861298">轻刀快马</a></td>
     </tr>
     <tr>
@@ -189,6 +228,12 @@
     </tr>
     <tr>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e2831ed418a84a046231c00">声东击西</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/64030b5f40894f3da2fbe5b3">正文三台</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/62d517139e6a635a41fd1002">X博士official</a></td>
     </tr>
     <tr>
       <td rowspan="19">成长·心理·职场</td>
@@ -287,7 +332,7 @@
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/6693ae814ce7c8de0f47e220">菠萝健康派</a></td>
     </tr>
     <tr>
-      <td rowspan="5">影视·音乐·艺术</td>
+      <td rowspan="11">影视·音乐·艺术</td>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e280faa418a84a0461f9bfb">展开讲讲</a></td>
     </tr>
     <tr>
@@ -303,7 +348,25 @@
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e5be2b3418a84a046127763">Vibration 歪波音室</a></td>
     </tr>
     <tr>
-      <td rowspan="11">喜剧·闲聊·泛谈</td>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/64259df8179eec5331c4aecc">电影巨辩</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e280fa8418a84a0461f929f">电影不无聊</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/667e582b5c33fe90f56fa236">见不得爵士乐</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/5f0e5de46d76607427dc3f19">九段琦谈</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/606409e6f9379dd612913de5">爱粤之城CantonLand</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/642ee248108d0f0baa431bcc">千梦群岛</a></td>
+    </tr>
+    <tr>
+      <td rowspan="19">喜剧·闲聊·泛谈</td>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/68dbd6cc8d35ed29c3064e9d">模棱三可</a></td>
     </tr>
     <tr>
@@ -336,12 +399,36 @@
     <tr>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/689a1c1616cbfc56f6893235">小天章</a></td>
     </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/60ed7b3a8d856ac2965d7ee6">三言两语 | 脱口秀演员闲谈录</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/62c2a763ee51bbc306720305">厨此以外</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/6142d485d68c1e33b46c7ea6">小房间（粤语）</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/6951e312febad13106eb017e">一起铁TALK</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/64472a38543df3d6757a93b5">手动存档</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/62176bef42107d36fefdf998">霓达故事</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/63834041f7bba5282e405ea2">鲶鱼夜话</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/66e2a2dc91e4685189e136f9">重重电波</a></td>
+    </tr>
   </tbody>
 </table>
 
 ## 音频下载
 
-仓库附带一个免登录的小宇宙音频下载器 `download_podcasts.py`（仅依赖 Python 3.8+ 标准库，无需 `pip install`）。配套的 `config.json` 已预填本清单全部 130 档播客的 `name` 与 `pid`，只需把想下的那档 `enabled` 改成 `true`。
+仓库附带一个免登录的小宇宙音频下载器 `download_podcasts.py`（仅依赖 Python 3.8+ 标准库，无需 `pip install`）。配套的 `config.json` 预填了播客的 `name` 与 `pid`，只需把想下的那档 `enabled` 改成 `true`；本清单新增的播客可按同样格式追加到 `podcasts` 数组中。
 
 ### 快速开始
 
