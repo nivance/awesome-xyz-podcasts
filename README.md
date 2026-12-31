@@ -4,9 +4,9 @@
 
 收录了来自知乎、公众号等平台推荐的小宇宙播客。
 
-共 134 档，按主题分为 10 类；点击播客名直达小宇宙页面。
+共 135 档，按主题分为 10 类；点击播客名直达小宇宙页面。
 
-截至 2026-12-30 核验，全部近半年内有更新。
+截至 2026-12-31 核验，全部近半年内有更新。
 
 <table>
   <thead>
@@ -87,7 +87,7 @@
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/67b18c9596e13cadcb525ad6">月球大叔</a></td>
     </tr>
     <tr>
-      <td rowspan="13">科技·AI·互联网</td>
+      <td rowspan="14">科技·AI·互联网</td>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/5e5c52c9418a84a04625e6cc">硅谷101</a></td>
     </tr>
     <tr>
@@ -125,6 +125,9 @@
     </tr>
     <tr>
       <td><a href="https://www.xiaoyuzhoufm.com/podcast/6a9956fafbb9512fc83ddbb5">Next Token | 词元之外</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://www.xiaoyuzhoufm.com/podcast/6a9e308e7af698329699ea80">易论AI</a></td>
     </tr>
     <tr>
       <td rowspan="7">读书·写作·出版</td>
